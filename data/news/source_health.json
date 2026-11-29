@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-28T04:00:14Z",
-  "coverage": 0.5,
+  "checked_at": "2026-11-29T02:19:40Z",
+  "coverage": 0.35,
   "enabled": 20,
   "gw": 13,
-  "healthy": 10,
+  "healthy": 7,
   "official_fpl_ok": true,
   "sources": [
     {
@@ -27,20 +27,24 @@
       "article_errors": 0,
       "article_validators": {
         "https://www.avfc.co.uk/news/2026/november/27/prematch-emery-previews-ipswich-encounter/": {
-          "etag": "W/\"fX6CvPbhKN\"",
-          "last_modified": "Sat, 28 Nov 2026 03:53:42 GMT"
+          "etag": "W/\"FacKSYuSME\"",
+          "last_modified": "Sun, 29 Nov 2026 02:15:53 GMT"
         },
         "https://www.avfc.co.uk/news/2026/november/27/prematch-team-news-for-tractor-boys-test/": {
-          "etag": "W/\"171K8NFcJ5\"",
-          "last_modified": "Sat, 28 Nov 2026 03:57:02 GMT"
+          "etag": "W/\"pkUT0A6Xmy\"",
+          "last_modified": "Sun, 29 Nov 2026 01:58:17 GMT"
+        },
+        "https://www.avfc.co.uk/news/2026/november/28/prematch-ipswich-v-villa-team-news/": {
+          "etag": "W/\"WtRuuQapn4\"",
+          "last_modified": "Sun, 29 Nov 2026 02:16:01 GMT"
         }
       },
       "club": "AVL",
-      "content_hash": "73c3e407f6666f6ad9eea2b0dbb32d8844ba322b8491a9472aa1068d29168138",
-      "documents": 3,
-      "etag": "W/\"9Drv89Hf0n\"",
+      "content_hash": "b2fb3e4f5392ac13742e8a378a9dc74abc55fbca9758a9526c193f0b2bb44d01",
+      "documents": 4,
+      "etag": "W/\"HwneIAWJU0\"",
       "id": "avl-news",
-      "last_modified": "Sat, 28 Nov 2026 03:59:44 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:17:58 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Aston Villa",
       "status": "ok",
@@ -80,16 +84,16 @@
       "article_errors": 0,
       "article_validators": {
         "https://www.brentfordfc.com/en/news/first-team-brentford-v-everton-team-news-aaron-hickey-nathan-collins-injury-update": {},
-        "https://www.brentfordfc.com/en/news/first-team-confirmed-brighton-v-brentford-premier-league-team-news-aaron-hickey": {},
         "https://www.brentfordfc.com/en/news/first-team-confirmed-everton-v-brentford-callum-wilson-premier-league-team-news-23-11-2026": {},
-        "https://www.brentfordfc.com/en/news/first-team-manchester-united-v-brentford-premier-league-28-11-2026-injury-update": {},
-        "https://www.brentfordfc.com/en/news/first-team-news-brighton-v-brentford-premier-league-josh-dasilva": {}
+        "https://www.brentfordfc.com/en/news/first-team-confirmed-manchester-united-v-brentford-premier-league-team-news-28-11-2026": {},
+        "https://www.brentfordfc.com/en/news/first-team-keith-andrews-callum-wislon-yehor-yarmoliuk-injury-update": {},
+        "https://www.brentfordfc.com/en/news/first-team-manchester-united-v-brentford-premier-league-28-11-2026-injury-update": {}
       },
       "club": "BRE",
-      "content_hash": "dffd640d7a294d3776602405808665ef475c468ff69d998ff06b2ae00c4d0c6d",
+      "content_hash": "8de4b3911969a9f565ef06fbdc5eccc073845f54c2cc3b1cc3157326073f620c",
       "documents": 6,
       "id": "bre-news",
-      "last_modified": "Sat, 28 Nov 2026 04:00:14 GMT",
+      "last_modified": "Sat, 28 Nov 2026 22:57:21 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Brentford",
       "status": "ok",
@@ -116,9 +120,9 @@
       "club": "COV",
       "content_hash": "8b41959fe8f62b1ed2790b3c87abcf6142b0c860ac6470ace1cb87e65cdc9366",
       "documents": 1,
-      "etag": "\"c7ad38d06eca5e0929a2736a2975b456\"",
+      "etag": "\"11d44867048f245c201ad71116b7568c\"",
       "id": "cov-news",
-      "last_modified": "Sat, 28 Nov 2026 02:03:16 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:05:26 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Coventry City",
       "status": "no_articles",
@@ -132,9 +136,9 @@
         "https://www.cpfc.co.uk/news/match-previews/the-opposite-view-sociedad-centre-back-sarr-declares-must-win-game/": {}
       },
       "club": "CRY",
-      "content_hash": "c9face1a50f25edeabb4008d4f56fa5a3fbd0750d73732b4bde200ba7f505c7a",
+      "content_hash": "c5cac8bcd049530b94c417c92f9fc60878f478db419e3f3efad8f31022f40805",
       "documents": 4,
-      "etag": "\"77rfhxg5ka8hac\"",
+      "etag": "\"1533vglog708q54\"",
       "id": "cry-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Crystal Palace",
@@ -147,9 +151,9 @@
       "club": "EVE",
       "content_hash": "54e2021d53c5959c4e3dc30111359c37658673c2e65215e1aaabf24197933129",
       "documents": 1,
-      "etag": "\"19be1c29ad5faa7b2b915bc757b9255b\"",
+      "etag": "\"e5157d4c2c07cdf06b1e8fbe1aadcd11\"",
       "id": "eve-news",
-      "last_modified": "Sat, 28 Nov 2026 02:03:17 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:03:14 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Everton",
       "status": "no_articles",
@@ -161,9 +165,9 @@
       "club": "FUL",
       "content_hash": "8408c6124d807047950e21e167dbc0c906db562bac8f712424e2d6e68d53383b",
       "documents": 1,
-      "etag": "\"722e13951b4a0e8373bd4942fe2f6ed7\"",
+      "etag": "\"f230e134ddc44f402ea139eb900a7c66\"",
       "id": "ful-news",
-      "last_modified": "Sat, 28 Nov 2026 02:04:00 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:04:07 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Fulham",
       "status": "no_articles",
@@ -175,9 +179,9 @@
       "club": "HUL",
       "content_hash": "ae5dba8159856b9013af68f9132af53df5ab7c82a18dddd39bb9c0ef4a2b3379",
       "documents": 1,
-      "etag": "\"71b9a896099ce340c38d3810f6706606\"",
+      "etag": "\"d00c13f8e8b20a71aa828f1610d6f5d1\"",
       "id": "hul-news",
-      "last_modified": "Sat, 28 Nov 2026 02:06:21 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:06:13 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Hull City",
       "status": "no_articles",
@@ -185,75 +189,61 @@
     },
     {
       "article_errors": 0,
-      "article_validators": {
-        "https://www.itfc.co.uk/news/2026/november/27/Leif-Davis-fitness-update-Ipswich-Town-Aston-Villa/": {
-          "etag": "\"ba77e01dbf9a098d7b9b6c367fd9aa06\"",
-          "last_modified": "Sat, 28 Nov 2026 02:10:44 GMT"
-        }
-      },
+      "article_validators": {},
       "club": "IPS",
-      "content_hash": "65095640d522901e78ffb8ec93ab2cc67fe088a575669a57ba9d7f978a01ba0d",
-      "documents": 2,
-      "etag": "\"d78d59ff3f5fc5b3583de1919833e3d6\"",
+      "content_hash": "578d08c725524831e16b4d9110550caffc9d92b10d3ad76e4a35a6ecd271baff",
+      "documents": 1,
+      "etag": "\"4855951e2e23edd1dfa06bacd0d27a2e\"",
       "id": "ips-news",
-      "last_modified": "Sat, 28 Nov 2026 02:10:44 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:10:38 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Ipswich Town",
-      "status": "ok",
+      "status": "no_articles",
       "url": "https://www.itfc.co.uk/news/"
     },
     {
       "article_errors": 0,
-      "article_validators": {
-        "https://www.leedsunited.com/en/news/good-business-for-leeds-lukas-nmecha-on-patience-fitness-and-his-time-at-elland-road": {},
-        "https://www.leedsunited.com/en/news/leeds-united-vs-coventry-city-team-news-key-stats-and-everything-you-need-to-know": {},
-        "https://www.leedsunited.com/en/news/we-are-good-in-our-dna-watch-daniels-pre-coventry-press-conference": {}
-      },
+      "article_validators": {},
       "club": "LEE",
-      "content_hash": "db1c8aa6592bbfdc2632bd986fe201147b206a354347c12ad6e873881f7776ed",
-      "documents": 4,
+      "content_hash": "8d1fc628894cfbf983b825a1947d84e020633566c8201116272dd4e3e60958e0",
+      "documents": 1,
       "id": "lee-news",
-      "last_modified": "Sat, 28 Nov 2026 03:28:33 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:19:43 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Leeds United",
-      "status": "ok",
+      "status": "no_articles",
       "url": "https://www.leedsunited.com/en/news"
     },
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.liverpoolfc.com/news/andoni-iraola-merseyside-derby-everton-press-conference": {},
-        "https://www.liverpoolfc.com/news/listing/mens-team-news": {},
-        "https://www.liverpoolfc.com/news/liverpools-injury-list-suspensions-and-availability": {},
-        "https://www.liverpoolfc.com/news/pre-everton-injury-update-victor-munoz-cody-gakpo-and-ryan-gravenberch": {},
-        "https://www.liverpoolfc.com/news/watch-andoni-iraola-press-conference-everton-liverpool": {}
+        "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026": {},
+        "https://www.liverpoolfc.com/news/listing/mens-team-news": {}
       },
       "club": "LIV",
-      "content_hash": "67ee8364f70e556838468eba3ca41623d9797d3f28e97ac9f35ed135605efff9",
-      "documents": 6,
+      "content_hash": "0258d2492a2779fcae8a551c97609b3f717003688bb5950024d1fb7d47efe04b",
+      "documents": 3,
       "id": "liv-news",
-      "last_modified": "Fri, 27 Nov 2026 19:18:43 GMT",
+      "last_modified": "Sat, 28 Nov 2026 21:29:24 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Liverpool",
       "status": "ok",
       "url": "https://www.liverpoolfc.com/news"
     },
     {
-      "article_errors": 0,
+      "article_errors": 1,
       "article_validators": {
-        "https://www.mancity.com/citytv/mens/enzo-maresca-arsenal-press-conference-63931378": {},
-        "https://www.mancity.com/news/mens/arsenal-v-city-match-preview-pl-29-nov-63931129": {},
-        "https://www.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931387": {},
-        "https://www.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-press-conference-injury-news-63931375": {}
+        "https://www.mancity.com/news/mens/arsenal-v-city-match-preview-pl-29-nov-63931129": {}
       },
       "club": "MCI",
-      "content_hash": "2591c5b8c798da8a5dd537f9490262d912fb3b11e76dc5bfd2c1c29d9f48ccf9",
-      "documents": 5,
+      "content_hash": "4f53bc435e0a76479d50b1c52d4e9ceb74bc820baba0aad6b6131a861d9641fe",
+      "documents": 1,
+      "error": "all discovered team-news articles failed to load",
       "id": "mci-news",
-      "last_modified": "Sat, 28 Nov 2026 03:31:34 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:01:54 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Manchester City",
-      "status": "ok",
+      "status": "error",
       "url": "https://www.mancity.com/news"
     },
     {
@@ -284,7 +274,7 @@
         "https://www.newcastleunited.com/en/news/nuw-international-call-ups-november-2026": {}
       },
       "club": "NEW",
-      "content_hash": "af3236bbaf1647800671fb3a0e431fc910e8477409690b96cfabdedb39ff0622",
+      "content_hash": "68c9bed6e92cc83561585146300aad0ed7a0c9277208430758ea50f2d408c599",
       "documents": 3,
       "id": "new-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
@@ -298,9 +288,9 @@
       "club": "NFO",
       "content_hash": "7e8d3ccef16c588705fe6cd8ac05f4850fda11480d3be8f3046c35028994a835",
       "documents": 1,
-      "etag": "\"914cd319e9fe3b4fa13b416fa8e44c4e\"",
+      "etag": "\"f8c1da00ebaee142bff7fb7e67fd0f2f\"",
       "id": "nfo-news",
-      "last_modified": "Sat, 28 Nov 2026 02:06:40 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:06:14 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Nottingham Forest",
       "status": "no_articles",
@@ -312,9 +302,9 @@
       "club": "SUN",
       "content_hash": "83ec15aaae3409e9a938b70f4d73928762d5e0ab7390b0daee6538811cc6d630",
       "documents": 1,
-      "etag": "\"ff7e2187921d4b149a1661ec5d81b251\"",
+      "etag": "\"5381b207a9f3f004a6b531d539d7cb91\"",
       "id": "sun-news",
-      "last_modified": "Sat, 28 Nov 2026 02:02:59 GMT",
+      "last_modified": "Sun, 29 Nov 2026 02:03:02 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Sunderland",
       "status": "no_articles",
@@ -333,6 +323,6 @@
       "url": "https://www.tottenhamhotspur.com/news/"
     }
   ],
-  "status": "amber",
+  "status": "red",
   "version": 1
 }

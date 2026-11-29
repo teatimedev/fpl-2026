@@ -1,12 +1,14 @@
 {
-  "affected_clubs": [],
+  "affected_clubs": [
+    "MCI"
+  ],
   "affected_owned": [],
-  "checked_at": "2026-11-28T04:00:14Z",
-  "claims": 2,
-  "coverage": 0.5,
+  "checked_at": "2026-11-29T02:19:40Z",
+  "claims": 0,
+  "coverage": 0.35,
   "deadline": "2026-12-01T18:30:00Z",
   "gw": 13,
-  "notification_key": "8436117437d4563106d6",
+  "notification_key": "23750a3868a947f9a8b6",
   "notify_required": false,
   "official_fpl": {
     "1": {
@@ -30,14 +32,14 @@
       "status": "a"
     },
     "102": {
+      "chance": 75,
+      "news": "Knock - 75% chance of playing",
+      "status": "d"
+    },
+    "103": {
       "chance": 100,
       "news": "",
       "status": "a"
-    },
-    "103": {
-      "chance": 0,
-      "news": "Lack of match fitness - Expected back 5 Dec",
-      "status": "i"
     },
     "104": {
       "chance": 100,
@@ -60,9 +62,9 @@
       "status": "i"
     },
     "108": {
-      "chance": null,
-      "news": "",
-      "status": "a"
+      "chance": 75,
+      "news": "Ankle injury - 75% chance of playing",
+      "status": "d"
     },
     "109": {
       "chance": null,
@@ -490,9 +492,9 @@
       "status": "a"
     },
     "186": {
-      "chance": 75,
-      "news": "Knee injury - 75% chance of playing",
-      "status": "d"
+      "chance": 100,
+      "news": "",
+      "status": "a"
     },
     "187": {
       "chance": 0,
@@ -925,9 +927,9 @@
       "status": "a"
     },
     "264": {
-      "chance": null,
-      "news": "",
-      "status": "a"
+      "chance": 25,
+      "news": "Groin injury - 25% chance of playing",
+      "status": "d"
     },
     "265": {
       "chance": null,
@@ -1295,9 +1297,9 @@
       "status": "a"
     },
     "330": {
-      "chance": null,
-      "news": "",
-      "status": "a"
+      "chance": 0,
+      "news": "Suspended until 5 Dec",
+      "status": "s"
     },
     "331": {
       "chance": 100,
@@ -1780,9 +1782,9 @@
       "status": "a"
     },
     "418": {
-      "chance": 100,
-      "news": "",
-      "status": "a"
+      "chance": 0,
+      "news": "Suspended until 5 Dec",
+      "status": "s"
     },
     "419": {
       "chance": 100,
@@ -1825,9 +1827,9 @@
       "status": "u"
     },
     "426": {
-      "chance": 75,
-      "news": "Illness - 75% chance of playing",
-      "status": "d"
+      "chance": 100,
+      "news": "",
+      "status": "a"
     },
     "427": {
       "chance": null,
@@ -3382,38 +3384,17 @@
   },
   "official_fpl_ok": true,
   "price_changed": [
-    35,
-    50,
-    94,
-    109,
-    124,
-    154,
-    160,
-    165,
-    224,
-    268,
-    330,
-    332,
-    346,
-    366,
-    443,
-    449,
-    464,
-    488,
-    489,
-    504,
-    553,
-    559,
-    569,
-    575,
-    623,
-    646,
-    651,
-    668
+    155,
+    186,
+    229,
+    327,
+    368,
+    412,
+    473
   ],
   "rebuild_required": true,
   "state_changed": false,
-  "status": "amber",
+  "status": "red",
   "urgent": false,
   "version": 1
 }

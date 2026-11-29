@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T04:08:35Z",
+ "generated": "2026-11-29T02:26:32Z",
  "latest_gw": 11,
  "gws": [
   {
@@ -145,15 +145,15 @@
    "gw": 11,
    "n": 370,
    "counts": {
-    "on_model": 160,
+    "on_model": 157,
     "minutes_watch": 45,
-    "unavailable": 35,
+    "variance": 64,
     "role_change": 8,
-    "variance": 63,
+    "unavailable": 38,
     "minutes_loss": 34,
-    "minutes_gain": 25
+    "minutes_gain": 24
    },
-   "generated": "2026-11-28T04:08:35Z"
+   "generated": "2026-11-29T02:26:32Z"
   }
  ],
  "classes_graded_gws": 10,

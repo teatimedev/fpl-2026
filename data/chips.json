@@ -14,45 +14,45 @@
    "weeks": [
     [
      13,
-     5.9
+     5.6
     ],
     [
      14,
-     5.7
+     5.5
     ],
     [
      15,
-     6.0
+     5.7
     ],
     [
      16,
-     8.1
+     7.7
     ],
     [
      17,
-     8.8
+     8.4
     ],
     [
      18,
-     8.8
+     8.5
     ],
     [
      19,
-     8.6
+     8.2
     ]
    ],
-   "best_gw": 17,
-   "best": 8.8,
-   "now": 5.9,
+   "best_gw": 18,
+   "best": 8.5,
+   "now": 5.6,
    "play": false,
-   "advice": "Hold. Best-looking week for this one is GW17 (8.8 extra points); this week is 5.9. Second copy (GW20\u201338): best week GW32 (10.5).",
+   "advice": "Hold. Best-looking week for this one is GW18 (8.5 extra points); this week is 5.6. Second copy (GW20\u201338): best week GW32 (10.1).",
    "last_eligible": 19,
    "later": [
     {
      "lo": 20,
      "hi": 38,
      "best_gw": 32,
-     "best": 10.5
+     "best": 10.1
     }
    ]
   },
@@ -61,8 +61,8 @@
    "weeks": [
     [
      20,
-     6.6,
-     "Haaland"
+     6.5,
+     "Palmer"
     ],
     [
      21,
@@ -96,7 +96,7 @@
     ],
     [
      27,
-     7.4,
+     7.5,
      "Haaland"
     ],
     [
@@ -106,12 +106,12 @@
     ],
     [
      29,
-     8.3,
+     8.4,
      "Haaland"
     ],
     [
      30,
-     8.5,
+     8.6,
      "Haaland"
     ],
     [
@@ -121,7 +121,7 @@
     ],
     [
      32,
-     8.8,
+     8.7,
      "Haaland"
     ],
     [
@@ -131,12 +131,12 @@
     ],
     [
      34,
-     7.7,
+     7.6,
      "Haaland"
     ],
     [
      35,
-     7.4,
+     7.3,
      "Haaland"
     ],
     [
@@ -156,12 +156,12 @@
     ]
    ],
    "best_gw": 32,
-   "best": 8.8,
+   "best": 8.7,
    "best_name": "Haaland",
    "now": null,
    "now_name": "",
    "play": false,
-   "advice": "Hold. Best week for this one is GW32: Haaland (8.8 extra).",
+   "advice": "Hold. Best week for this one is GW32: Haaland (8.7 extra).",
    "anyone": [
     32,
     8.6,
@@ -175,11 +175,11 @@
    "weeks": [
     [
      13,
-     4.7
+     4.9
     ],
     [
      14,
-     5.0
+     6.0
     ],
     [
      15,
@@ -187,39 +187,39 @@
     ],
     [
      16,
-     7.8
+     8.2
     ],
     [
      17,
-     4.2
+     4.6
     ],
     [
      18,
-     3.8
+     3.5
     ],
     [
      19,
-     10.7
+     11.6
     ]
    ],
    "best_gw": 19,
-   "best": 10.7,
-   "now": 4.7,
+   "best": 11.6,
+   "now": 4.9,
    "play": false,
-   "advice": "Hold. Widest gap left is GW19 (10.7 behind the optimised one-week squad); this week 4.7.",
+   "advice": "Hold. Widest gap left is GW19 (11.6 behind the optimised one-week squad); this week 4.9.",
    "last_eligible": 19
   },
   "wildcard": {
    "name": "Wildcard",
-   "now": 6.1,
+   "now": 6.2,
    "gap_trend": [
     [
      13,
-     4.7
+     4.9
     ],
     [
      14,
-     5.0
+     6.0
     ],
     [
      15,
@@ -227,34 +227,34 @@
     ],
     [
      16,
-     7.8
+     8.2
     ],
     [
      17,
-     4.2
+     4.6
     ],
     [
      18,
-     3.8
+     3.5
     ],
     [
      19,
-     10.7
+     11.6
     ]
    ],
    "play": false,
-   "advice": "Hold. Unlimited transfers now are worth 6.1 over the window. The squad is decaying: gap to the optimised one-week squad 4.7 \u2192 10.7 by GW19.",
+   "advice": "Hold. Unlimited transfers now are worth 6.2 over the window. The squad is decaying: gap to the optimised one-week squad 4.9 \u2192 11.6 by GW19.",
    "last_eligible": 19
   }
  },
  "gaps": {
-  "13": 4.7,
-  "14": 5.0,
+  "13": 4.9,
+  "14": 6.0,
   "15": 5.9,
-  "16": 7.8,
-  "17": 4.2,
-  "18": 3.8,
-  "19": 10.7
+  "16": 8.2,
+  "17": 4.6,
+  "18": 3.5,
+  "19": 11.6
  },
  "method": "Incremental points relative to ordinary XI, captain fallback and autosubs. Free Hit uses a linear candidate search followed by full lineup scoring. Timing assumes the current squad and forecasts persist; future transfers and joint chip scheduling are not modelled."
 }
