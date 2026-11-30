@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-29T02:19:40Z",
-  "coverage": 0.35,
+  "checked_at": "2026-11-30T02:02:42Z",
+  "coverage": 0.4,
   "enabled": 20,
   "gw": 13,
-  "healthy": 7,
+  "healthy": 8,
   "official_fpl_ok": true,
   "sources": [
     {
@@ -26,25 +26,17 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.avfc.co.uk/news/2026/november/27/prematch-emery-previews-ipswich-encounter/": {
-          "etag": "W/\"FacKSYuSME\"",
-          "last_modified": "Sun, 29 Nov 2026 02:15:53 GMT"
-        },
-        "https://www.avfc.co.uk/news/2026/november/27/prematch-team-news-for-tractor-boys-test/": {
-          "etag": "W/\"pkUT0A6Xmy\"",
-          "last_modified": "Sun, 29 Nov 2026 01:58:17 GMT"
-        },
         "https://www.avfc.co.uk/news/2026/november/28/prematch-ipswich-v-villa-team-news/": {
-          "etag": "W/\"WtRuuQapn4\"",
-          "last_modified": "Sun, 29 Nov 2026 02:16:01 GMT"
+          "etag": "W/\"XuaOgH6Npw\"",
+          "last_modified": "Mon, 30 Nov 2026 02:02:45 GMT"
         }
       },
       "club": "AVL",
-      "content_hash": "b2fb3e4f5392ac13742e8a378a9dc74abc55fbca9758a9526c193f0b2bb44d01",
-      "documents": 4,
-      "etag": "W/\"HwneIAWJU0\"",
+      "content_hash": "e9971e702ccd9dcc6c558c2d4d06e88d71d0840a0cceba618d944196c049feb2",
+      "documents": 2,
+      "etag": "W/\"dRX3bjtncY\"",
       "id": "avl-news",
-      "last_modified": "Sun, 29 Nov 2026 02:17:58 GMT",
+      "last_modified": "Mon, 30 Nov 2026 02:02:43 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Aston Villa",
       "status": "ok",
@@ -54,12 +46,12 @@
       "article_errors": 0,
       "article_validators": {
         "https://www.brightonandhovealbion.com/first-team-men-squad": {
-          "etag": "\"kfk96h\""
+          "etag": "\"10wxl0p\""
         }
       },
       "club": "BHA",
       "content_hash": "ab2a74c84f65f5f6162c348ea52d2fb6792873a48c913eb6b241db4a880a6d3c",
-      "documents": 0,
+      "documents": 1,
       "etag": "\"2w6v3e\"",
       "id": "bha-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
@@ -90,10 +82,10 @@
         "https://www.brentfordfc.com/en/news/first-team-manchester-united-v-brentford-premier-league-28-11-2026-injury-update": {}
       },
       "club": "BRE",
-      "content_hash": "8de4b3911969a9f565ef06fbdc5eccc073845f54c2cc3b1cc3157326073f620c",
+      "content_hash": "4fc370c7028a3b0fd9208892f7c004261acc06beb98200de9c06313d04e240e4",
       "documents": 6,
       "id": "bre-news",
-      "last_modified": "Sat, 28 Nov 2026 22:57:21 GMT",
+      "last_modified": "Mon, 30 Nov 2026 01:17:22 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Brentford",
       "status": "ok",
@@ -119,7 +111,7 @@
       "article_validators": {},
       "club": "COV",
       "content_hash": "8b41959fe8f62b1ed2790b3c87abcf6142b0c860ac6470ace1cb87e65cdc9366",
-      "documents": 1,
+      "documents": 0,
       "etag": "\"11d44867048f245c201ad71116b7568c\"",
       "id": "cov-news",
       "last_modified": "Sun, 29 Nov 2026 02:05:26 GMT",
@@ -131,14 +123,12 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.cpfc.co.uk/news/first-team/team-news-five-changes-for-real-sociedad-test/": {},
-        "https://www.cpfc.co.uk/news/match-previews/": {},
-        "https://www.cpfc.co.uk/news/match-previews/the-opposite-view-sociedad-centre-back-sarr-declares-must-win-game/": {}
+        "https://www.cpfc.co.uk/news/match-previews/": {}
       },
       "club": "CRY",
-      "content_hash": "c5cac8bcd049530b94c417c92f9fc60878f478db419e3f3efad8f31022f40805",
-      "documents": 4,
-      "etag": "\"1533vglog708q54\"",
+      "content_hash": "7c3954707591e7aa266e874a0735b66296118a0dcedb41199fab8a2dcac656b6",
+      "documents": 2,
+      "etag": "\"tx0nyzk5gc985n\"",
       "id": "cry-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Crystal Palace",
@@ -150,7 +140,7 @@
       "article_validators": {},
       "club": "EVE",
       "content_hash": "54e2021d53c5959c4e3dc30111359c37658673c2e65215e1aaabf24197933129",
-      "documents": 1,
+      "documents": 0,
       "etag": "\"e5157d4c2c07cdf06b1e8fbe1aadcd11\"",
       "id": "eve-news",
       "last_modified": "Sun, 29 Nov 2026 02:03:14 GMT",
@@ -165,9 +155,9 @@
       "club": "FUL",
       "content_hash": "8408c6124d807047950e21e167dbc0c906db562bac8f712424e2d6e68d53383b",
       "documents": 1,
-      "etag": "\"f230e134ddc44f402ea139eb900a7c66\"",
+      "etag": "\"73d380a0dadce09cf9f455a2f322e209\"",
       "id": "ful-news",
-      "last_modified": "Sun, 29 Nov 2026 02:04:07 GMT",
+      "last_modified": "Sun, 29 Nov 2026 14:14:01 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Fulham",
       "status": "no_articles",
@@ -179,9 +169,9 @@
       "club": "HUL",
       "content_hash": "ae5dba8159856b9013af68f9132af53df5ab7c82a18dddd39bb9c0ef4a2b3379",
       "documents": 1,
-      "etag": "\"d00c13f8e8b20a71aa828f1610d6f5d1\"",
+      "etag": "\"c0e70a682b831220f19268047f661568\"",
       "id": "hul-news",
-      "last_modified": "Sun, 29 Nov 2026 02:06:13 GMT",
+      "last_modified": "Sun, 29 Nov 2026 17:24:54 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Hull City",
       "status": "no_articles",
@@ -192,7 +182,7 @@
       "article_validators": {},
       "club": "IPS",
       "content_hash": "578d08c725524831e16b4d9110550caffc9d92b10d3ad76e4a35a6ecd271baff",
-      "documents": 1,
+      "documents": 0,
       "etag": "\"4855951e2e23edd1dfa06bacd0d27a2e\"",
       "id": "ips-news",
       "last_modified": "Sun, 29 Nov 2026 02:10:38 GMT",
@@ -205,10 +195,10 @@
       "article_errors": 0,
       "article_validators": {},
       "club": "LEE",
-      "content_hash": "8d1fc628894cfbf983b825a1947d84e020633566c8201116272dd4e3e60958e0",
+      "content_hash": "0ed2faced03f3fb817f63ebf16f93d67b799165ced8f4849d587d5cd03be3def",
       "documents": 1,
       "id": "lee-news",
-      "last_modified": "Sun, 29 Nov 2026 02:19:43 GMT",
+      "last_modified": "Mon, 30 Nov 2026 02:02:45 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Leeds United",
       "status": "no_articles",
@@ -217,33 +207,36 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026": {},
-        "https://www.liverpoolfc.com/news/listing/mens-team-news": {}
+        "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-everton-1-1-liverpool": {},
+        "https://www.liverpoolfc.com/news/listing/mens-team-news": {},
+        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton": {},
+        "https://www.liverpoolfc.com/news/video-watch-andoni-iraola-post-merseyside-derby-press-conference": {}
       },
       "club": "LIV",
-      "content_hash": "0258d2492a2779fcae8a551c97609b3f717003688bb5950024d1fb7d47efe04b",
-      "documents": 3,
+      "content_hash": "c7a878afbb1f40d49e8787b9663e8f0e131cb94aeeacdd42e5ede76ae14297bb",
+      "documents": 5,
       "id": "liv-news",
-      "last_modified": "Sat, 28 Nov 2026 21:29:24 GMT",
+      "last_modified": "Sun, 29 Nov 2026 18:02:51 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Liverpool",
       "status": "ok",
       "url": "https://www.liverpoolfc.com/news"
     },
     {
-      "article_errors": 1,
+      "article_errors": 0,
       "article_validators": {
-        "https://www.mancity.com/news/mens/arsenal-v-city-match-preview-pl-29-nov-63931129": {}
+        "https://www.mancity.com/citytv/mens/enzo-maresca-arsenal-manchester-city-premier-league-press-conference-63931580": {
+          "last_modified": "Mon, 30 Nov 2026 01:58:58 GMT"
+        }
       },
       "club": "MCI",
-      "content_hash": "4f53bc435e0a76479d50b1c52d4e9ceb74bc820baba0aad6b6131a861d9641fe",
-      "documents": 1,
-      "error": "all discovered team-news articles failed to load",
+      "content_hash": "605a730276830d12bcec6121116011849421eb3f82e1310f5153dc0d51ded511",
+      "documents": 2,
       "id": "mci-news",
-      "last_modified": "Sun, 29 Nov 2026 02:01:54 GMT",
+      "last_modified": "Mon, 30 Nov 2026 01:57:36 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Manchester City",
-      "status": "error",
+      "status": "ok",
       "url": "https://www.mancity.com/news"
     },
     {
@@ -270,12 +263,11 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-livramento-on-his-way-back-ahead-of-brighton-battle": {},
-        "https://www.newcastleunited.com/en/news/nuw-international-call-ups-november-2026": {}
+        "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-livramento-on-his-way-back-ahead-of-brighton-battle": {}
       },
       "club": "NEW",
-      "content_hash": "68c9bed6e92cc83561585146300aad0ed7a0c9277208430758ea50f2d408c599",
-      "documents": 3,
+      "content_hash": "82bd00e702ccac63a87818effe46ada33a094a14f5bacd570f14eee84cf79191",
+      "documents": 2,
       "id": "new-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Newcastle United",
@@ -287,7 +279,7 @@
       "article_validators": {},
       "club": "NFO",
       "content_hash": "7e8d3ccef16c588705fe6cd8ac05f4850fda11480d3be8f3046c35028994a835",
-      "documents": 1,
+      "documents": 0,
       "etag": "\"f8c1da00ebaee142bff7fb7e67fd0f2f\"",
       "id": "nfo-news",
       "last_modified": "Sun, 29 Nov 2026 02:06:14 GMT",
@@ -301,7 +293,7 @@
       "article_validators": {},
       "club": "SUN",
       "content_hash": "83ec15aaae3409e9a938b70f4d73928762d5e0ab7390b0daee6538811cc6d630",
-      "documents": 1,
+      "documents": 0,
       "etag": "\"5381b207a9f3f004a6b531d539d7cb91\"",
       "id": "sun-news",
       "last_modified": "Sun, 29 Nov 2026 02:03:02 GMT",

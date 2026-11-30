@@ -6205,6 +6205,15 @@
       "canonical": "Dino Kaiser",
       "club": "FUL",
       "player_id": 674
+    },
+    {
+      "aliases": [
+        "Proctor",
+        "Tom Proctor"
+      ],
+      "canonical": "Tom Proctor",
+      "club": "SUN",
+      "player_id": 675
     }
   ],
   "version": 1
