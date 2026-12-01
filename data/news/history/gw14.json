@@ -1,0 +1,29 @@
+{
+  "claims": [
+    {
+      "availability_scope_verified": false,
+      "checked_at": "2026-12-01T21:36:25Z",
+      "claim_type": "explicit_out",
+      "club": "BRE",
+      "confidence": "review",
+      "decision": "candidate",
+      "excerpt": "Callum Wilson will miss Brentford\u2019s Premier League game against Arsenal after picking up a knock in Saturday\u2019s 4-0 win at Manchester United.",
+      "extraction_version": "explicit-fixture-subject-v3",
+      "gw": 14,
+      "id": "ev-74e5d19b70e813ac",
+      "observed_at": "2026-12-01T21:36:25Z",
+      "player": "Callum Wilson",
+      "player_id": 108,
+      "published_at": "2026-12-01T13:45:00+00:00",
+      "publisher": "Brentford",
+      "reason": "fixture_not_matched",
+      "source_id": "bre-news",
+      "title": "Keith Andrews provides Callum Wilson injury update ahead of Arsenal clash | Brentford FC",
+      "url": "https://www.brentfordfc.com/en/news/first-team-callum-wilson-injury-update-brentford-v-arsenal-premier-league-02-12-2026"
+    }
+  ],
+  "deadline": "2026-12-05T11:00:00Z",
+  "gw": 14,
+  "policy": "explicit absences auto-apply; nuanced claims are review candidates",
+  "version": 1
+}

@@ -1,5 +1,5 @@
 {
- "gw": 13,
+ "gw": 14,
  "dgw": {},
  "bgw": {},
  "heuristics": {
@@ -12,10 +12,6 @@
   "bboost": {
    "name": "Bench Boost",
    "weeks": [
-    [
-     13,
-     6.7
-    ],
     [
      14,
      6.8
@@ -43,9 +39,9 @@
    ],
    "best_gw": 17,
    "best": 9.2,
-   "now": 6.7,
+   "now": 6.8,
    "play": false,
-   "advice": "Hold. Best-looking week for this one is GW17 (9.2 extra points); this week is 6.7. Second copy (GW20\u201338): best week GW32 (10.4).",
+   "advice": "Hold. Best-looking week for this one is GW17 (9.2 extra points); this week is 6.8. Second copy (GW20\u201338): best week GW32 (10.4).",
    "last_eligible": 19,
    "later": [
     {
@@ -174,10 +170,6 @@
    "name": "Free Hit",
    "weeks": [
     [
-     13,
-     4.9
-    ],
-    [
      14,
      5.2
     ],
@@ -191,7 +183,7 @@
     ],
     [
      17,
-     4.6
+     6.1
     ],
     [
      18,
@@ -204,19 +196,15 @@
    ],
    "best_gw": 19,
    "best": 10.9,
-   "now": 4.9,
+   "now": 5.2,
    "play": false,
-   "advice": "Hold. Widest gap left is GW19 (10.9 behind the optimised one-week squad); this week 4.9.",
+   "advice": "Hold. Widest gap left is GW19 (10.9 behind the optimised one-week squad); this week 5.2.",
    "last_eligible": 19
   },
   "wildcard": {
    "name": "Wildcard",
-   "now": 5.1,
+   "now": 4.9,
    "gap_trend": [
-    [
-     13,
-     4.9
-    ],
     [
      14,
      5.2
@@ -231,7 +219,7 @@
     ],
     [
      17,
-     4.6
+     6.1
     ],
     [
      18,
@@ -243,16 +231,15 @@
     ]
    ],
    "play": false,
-   "advice": "Hold. Unlimited transfers now are worth 5.1 over the window. The squad is decaying: gap to the optimised one-week squad 4.9 \u2192 10.9 by GW19.",
+   "advice": "Hold. Unlimited transfers now are worth 4.9 over the window. The squad is decaying: gap to the optimised one-week squad 5.2 \u2192 10.9 by GW19.",
    "last_eligible": 19
   }
  },
  "gaps": {
-  "13": 4.9,
   "14": 5.2,
   "15": 5.2,
   "16": 7.3,
-  "17": 4.6,
+  "17": 6.1,
   "18": 3.2,
   "19": 10.9
  },
