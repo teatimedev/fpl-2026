@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-11-30T02:02:42Z",
-  "coverage": 0.4,
+  "checked_at": "2026-12-01T02:41:19Z",
+  "coverage": 0.5,
   "enabled": 20,
   "gw": 13,
-  "healthy": 8,
+  "healthy": 10,
   "official_fpl_ok": true,
   "sources": [
     {
       "article_errors": 0,
       "article_validators": {
         "https://www.arsenal.com/meetings-and-events/conferences": {
-          "etag": "\"emvq6dku0i1t05\""
+          "etag": "\"12j0fef0gso1szp\""
         }
       },
       "club": "ARS",
-      "content_hash": "3a63c00aa91f6a67be1459aa19d9728ec2c9798bacb903cabee804b03342cd0a",
+      "content_hash": "4df04abcf46aedd6c25a93bc465510586096eb9ef8785389d7f9b216d3c2d9ad",
       "documents": 2,
-      "etag": "\"oghl6fmc5y1ru3\"",
+      "etag": "\"y9gqu6ucvh1rtn\"",
       "id": "ars-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Arsenal",
@@ -26,17 +26,17 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.avfc.co.uk/news/2026/november/28/prematch-ipswich-v-villa-team-news/": {
-          "etag": "W/\"XuaOgH6Npw\"",
-          "last_modified": "Mon, 30 Nov 2026 02:02:45 GMT"
+        "https://www.avfc.co.uk/news/2026/november/30/prematch-everton-fpl-preview/": {
+          "etag": "W/\"Oqhhi3AKDp\"",
+          "last_modified": "Tue, 01 Dec 2026 02:41:22 GMT"
         }
       },
       "club": "AVL",
-      "content_hash": "e9971e702ccd9dcc6c558c2d4d06e88d71d0840a0cceba618d944196c049feb2",
+      "content_hash": "a2fdd798aecc13719d8f6ca76f11c2330f0a15552f4b510fb935cb8c5c5d4bbd",
       "documents": 2,
-      "etag": "W/\"dRX3bjtncY\"",
+      "etag": "W/\"CiPb0OMryp\"",
       "id": "avl-news",
-      "last_modified": "Mon, 30 Nov 2026 02:02:43 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:36:23 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Aston Villa",
       "status": "ok",
@@ -51,7 +51,7 @@
       },
       "club": "BHA",
       "content_hash": "ab2a74c84f65f5f6162c348ea52d2fb6792873a48c913eb6b241db4a880a6d3c",
-      "documents": 1,
+      "documents": 0,
       "etag": "\"2w6v3e\"",
       "id": "bha-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
@@ -82,10 +82,10 @@
         "https://www.brentfordfc.com/en/news/first-team-manchester-united-v-brentford-premier-league-28-11-2026-injury-update": {}
       },
       "club": "BRE",
-      "content_hash": "4fc370c7028a3b0fd9208892f7c004261acc06beb98200de9c06313d04e240e4",
+      "content_hash": "c67aec486a77ee05511ce42c577a7cab9d6e09f9fba83f0dd9de34fd385e1b1f",
       "documents": 6,
       "id": "bre-news",
-      "last_modified": "Mon, 30 Nov 2026 01:17:22 GMT",
+      "last_modified": "Tue, 01 Dec 2026 01:24:08 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Brentford",
       "status": "ok",
@@ -111,10 +111,10 @@
       "article_validators": {},
       "club": "COV",
       "content_hash": "8b41959fe8f62b1ed2790b3c87abcf6142b0c860ac6470ace1cb87e65cdc9366",
-      "documents": 0,
-      "etag": "\"11d44867048f245c201ad71116b7568c\"",
+      "documents": 1,
+      "etag": "\"ee2da059ecaa44420ba1b4ef82cf30a0\"",
       "id": "cov-news",
-      "last_modified": "Sun, 29 Nov 2026 02:05:26 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:05:30 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Coventry City",
       "status": "no_articles",
@@ -126,9 +126,9 @@
         "https://www.cpfc.co.uk/news/match-previews/": {}
       },
       "club": "CRY",
-      "content_hash": "7c3954707591e7aa266e874a0735b66296118a0dcedb41199fab8a2dcac656b6",
+      "content_hash": "676c6d86ccd06d9daf682e806ccff6bdc9d07498b3be5fbe1b90c2a3a7d1ec16",
       "documents": 2,
-      "etag": "\"tx0nyzk5gc985n\"",
+      "etag": "\"2kqgz5hcbe984g\"",
       "id": "cry-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Crystal Palace",
@@ -140,10 +140,10 @@
       "article_validators": {},
       "club": "EVE",
       "content_hash": "54e2021d53c5959c4e3dc30111359c37658673c2e65215e1aaabf24197933129",
-      "documents": 0,
-      "etag": "\"e5157d4c2c07cdf06b1e8fbe1aadcd11\"",
+      "documents": 1,
+      "etag": "\"0889c66d2ec03a63441a15a2798d4d36\"",
       "id": "eve-news",
-      "last_modified": "Sun, 29 Nov 2026 02:03:14 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:03:02 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Everton",
       "status": "no_articles",
@@ -155,9 +155,9 @@
       "club": "FUL",
       "content_hash": "8408c6124d807047950e21e167dbc0c906db562bac8f712424e2d6e68d53383b",
       "documents": 1,
-      "etag": "\"73d380a0dadce09cf9f455a2f322e209\"",
+      "etag": "\"19acde39e5d78d7d28de9bc2908aa147\"",
       "id": "ful-news",
-      "last_modified": "Sun, 29 Nov 2026 14:14:01 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:03:56 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Fulham",
       "status": "no_articles",
@@ -169,9 +169,9 @@
       "club": "HUL",
       "content_hash": "ae5dba8159856b9013af68f9132af53df5ab7c82a18dddd39bb9c0ef4a2b3379",
       "documents": 1,
-      "etag": "\"c0e70a682b831220f19268047f661568\"",
+      "etag": "\"e11e001619292e77b4a3ef17ebd8887c\"",
       "id": "hul-news",
-      "last_modified": "Sun, 29 Nov 2026 17:24:54 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:06:27 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Hull City",
       "status": "no_articles",
@@ -179,44 +179,54 @@
     },
     {
       "article_errors": 0,
-      "article_validators": {},
+      "article_validators": {
+        "https://www.itfc.co.uk/news/2026/november/30/Early-Ipswich-Town-team-news-Coventry-City-Premier-League/": {
+          "etag": "\"b05353a58b0f33324d434b6e885f46ed\"",
+          "last_modified": "Tue, 01 Dec 2026 02:11:49 GMT"
+        },
+        "https://www.itfc.co.uk/news/2026/november/30/matchday-guide---coventry-city--a-/": {
+          "etag": "\"f1dbedeeed29ee9b37f12d393ed3c80d\"",
+          "last_modified": "Tue, 01 Dec 2026 02:11:49 GMT"
+        }
+      },
       "club": "IPS",
-      "content_hash": "578d08c725524831e16b4d9110550caffc9d92b10d3ad76e4a35a6ecd271baff",
-      "documents": 0,
-      "etag": "\"4855951e2e23edd1dfa06bacd0d27a2e\"",
+      "content_hash": "dc00d24399870ad5df56bdfedd80e8a5a73f2a47e3738d7f791d6b7016363c59",
+      "documents": 3,
+      "etag": "\"b281669d6988f82293ca5fe7be782e84\"",
       "id": "ips-news",
-      "last_modified": "Sun, 29 Nov 2026 02:10:38 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:11:49 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Ipswich Town",
-      "status": "no_articles",
+      "status": "ok",
       "url": "https://www.itfc.co.uk/news/"
     },
     {
       "article_errors": 0,
-      "article_validators": {},
+      "article_validators": {
+        "https://www.leedsunited.com/en/news/no-fresh-concerns-says-farke-as-squad-prepares-for-manchester-city-without-suspended-man": {},
+        "https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-man-city-press-conference": {}
+      },
       "club": "LEE",
-      "content_hash": "0ed2faced03f3fb817f63ebf16f93d67b799165ced8f4849d587d5cd03be3def",
-      "documents": 1,
+      "content_hash": "9854912ab20e0fb2b1644d963dbd51cf630e23e45cae67c6daca80d5b5171020",
+      "documents": 3,
       "id": "lee-news",
-      "last_modified": "Mon, 30 Nov 2026 02:02:45 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:06:21 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Leeds United",
-      "status": "no_articles",
+      "status": "ok",
       "url": "https://www.leedsunited.com/en/news"
     },
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-everton-1-1-liverpool": {},
         "https://www.liverpoolfc.com/news/listing/mens-team-news": {},
-        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton": {},
-        "https://www.liverpoolfc.com/news/video-watch-andoni-iraola-post-merseyside-derby-press-conference": {}
+        "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-sunderland-press-conference": {}
       },
       "club": "LIV",
-      "content_hash": "c7a878afbb1f40d49e8787b9663e8f0e131cb94aeeacdd42e5ede76ae14297bb",
-      "documents": 5,
+      "content_hash": "852d26ca6cc3172129e48a7bbf591536ca51426b79fc62aa4843effbab03f1e9",
+      "documents": 3,
       "id": "liv-news",
-      "last_modified": "Sun, 29 Nov 2026 18:02:51 GMT",
+      "last_modified": "Mon, 30 Nov 2026 20:59:10 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Liverpool",
       "status": "ok",
@@ -225,15 +235,15 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.mancity.com/citytv/mens/enzo-maresca-arsenal-manchester-city-premier-league-press-conference-63931580": {
-          "last_modified": "Mon, 30 Nov 2026 01:58:58 GMT"
+        "https://www.mancity.com/news/mens/man-city-v-leeds-match-preview-pl-2-dec-63931488": {
+          "last_modified": "Tue, 01 Dec 2026 02:18:35 GMT"
         }
       },
       "club": "MCI",
-      "content_hash": "605a730276830d12bcec6121116011849421eb3f82e1310f5153dc0d51ded511",
+      "content_hash": "070ffe73c357af570da6abf367909a815970d6e4ee043c98bca8df9aaecdf9f3",
       "documents": 2,
       "id": "mci-news",
-      "last_modified": "Mon, 30 Nov 2026 01:57:36 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:17:54 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Manchester City",
       "status": "ok",
@@ -266,7 +276,7 @@
         "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-livramento-on-his-way-back-ahead-of-brighton-battle": {}
       },
       "club": "NEW",
-      "content_hash": "82bd00e702ccac63a87818effe46ada33a094a14f5bacd570f14eee84cf79191",
+      "content_hash": "38a1bd93c3c96aea673407a78f1c0116652a16d7d161f24affa45a28133b9135",
       "documents": 2,
       "id": "new-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
@@ -279,10 +289,10 @@
       "article_validators": {},
       "club": "NFO",
       "content_hash": "7e8d3ccef16c588705fe6cd8ac05f4850fda11480d3be8f3046c35028994a835",
-      "documents": 0,
-      "etag": "\"f8c1da00ebaee142bff7fb7e67fd0f2f\"",
+      "documents": 1,
+      "etag": "\"9badc237404526ec501c874f55fc5ac8\"",
       "id": "nfo-news",
-      "last_modified": "Sun, 29 Nov 2026 02:06:14 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:05:59 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Nottingham Forest",
       "status": "no_articles",
@@ -293,10 +303,10 @@
       "article_validators": {},
       "club": "SUN",
       "content_hash": "83ec15aaae3409e9a938b70f4d73928762d5e0ab7390b0daee6538811cc6d630",
-      "documents": 0,
-      "etag": "\"5381b207a9f3f004a6b531d539d7cb91\"",
+      "documents": 1,
+      "etag": "\"057c89a129ae9b7092b43f5c7559b9ab\"",
       "id": "sun-news",
-      "last_modified": "Sun, 29 Nov 2026 02:03:02 GMT",
+      "last_modified": "Tue, 01 Dec 2026 02:03:01 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Sunderland",
       "status": "no_articles",
@@ -306,7 +316,7 @@
       "article_errors": 0,
       "article_validators": {},
       "club": "TOT",
-      "content_hash": "9013918ff86b47b76f70a9fb7f5770f71bcd61ad0c31dbb0978bff73b60a6856",
+      "content_hash": "de21eb7e5dc907d1e715c4ea4be68e9874803bff24c71a0508e05e496941da87",
       "documents": 1,
       "id": "tot-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
@@ -315,6 +325,6 @@
       "url": "https://www.tottenhamhotspur.com/news/"
     }
   ],
-  "status": "red",
+  "status": "amber",
   "version": 1
 }

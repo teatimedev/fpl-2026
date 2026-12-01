@@ -175,86 +175,86 @@
    "weeks": [
     [
      13,
-     5.5
-    ],
-    [
-     14,
-     5.9
-    ],
-    [
-     15,
      4.9
     ],
     [
+     14,
+     5.2
+    ],
+    [
+     15,
+     5.2
+    ],
+    [
      16,
-     7.7
+     7.3
     ],
     [
      17,
-     5.3
+     4.6
     ],
     [
      18,
-     3.8
+     3.2
     ],
     [
      19,
-     11.3
+     10.9
     ]
    ],
    "best_gw": 19,
-   "best": 11.3,
-   "now": 5.5,
+   "best": 10.9,
+   "now": 4.9,
    "play": false,
-   "advice": "Hold. Widest gap left is GW19 (11.3 behind the optimised one-week squad); this week 5.5.",
+   "advice": "Hold. Widest gap left is GW19 (10.9 behind the optimised one-week squad); this week 4.9.",
    "last_eligible": 19
   },
   "wildcard": {
    "name": "Wildcard",
-   "now": 4.2,
+   "now": 5.1,
    "gap_trend": [
     [
      13,
-     5.5
-    ],
-    [
-     14,
-     5.9
-    ],
-    [
-     15,
      4.9
     ],
     [
+     14,
+     5.2
+    ],
+    [
+     15,
+     5.2
+    ],
+    [
      16,
-     7.7
+     7.3
     ],
     [
      17,
-     5.3
+     4.6
     ],
     [
      18,
-     3.8
+     3.2
     ],
     [
      19,
-     11.3
+     10.9
     ]
    ],
    "play": false,
-   "advice": "Hold. Unlimited transfers now are worth 4.2 over the window. The squad is decaying: gap to the optimised one-week squad 5.5 \u2192 11.3 by GW19.",
+   "advice": "Hold. Unlimited transfers now are worth 5.1 over the window. The squad is decaying: gap to the optimised one-week squad 4.9 \u2192 10.9 by GW19.",
    "last_eligible": 19
   }
  },
  "gaps": {
-  "13": 5.5,
-  "14": 5.9,
-  "15": 4.9,
-  "16": 7.7,
-  "17": 5.3,
-  "18": 3.8,
-  "19": 11.3
+  "13": 4.9,
+  "14": 5.2,
+  "15": 5.2,
+  "16": 7.3,
+  "17": 4.6,
+  "18": 3.2,
+  "19": 10.9
  },
  "method": "Incremental points relative to ordinary XI, captain fallback and autosubs. Free Hit uses a linear candidate search followed by full lineup scoring. Timing assumes the current squad and forecasts persist; future transfers and joint chip scheduling are not modelled."
 }

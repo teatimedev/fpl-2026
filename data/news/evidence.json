@@ -1,5 +1,27 @@
 {
-  "claims": [],
+  "claims": [
+    {
+      "availability_scope_verified": false,
+      "checked_at": "2026-12-01T02:41:19Z",
+      "claim_type": "available",
+      "club": "LEE",
+      "confidence": "review",
+      "decision": "candidate",
+      "excerpt": "\"Obviously Jayden Bogle is not available, but as it stands, it seems like everyone else in the squad is available and came through the last game without problems.\"",
+      "extraction_version": "explicit-fixture-subject-v3",
+      "gw": 13,
+      "id": "ev-41d2577dbe901602",
+      "observed_at": "2026-12-01T02:41:19Z",
+      "player": "Jayden Bogle",
+      "player_id": 330,
+      "published_at": null,
+      "publisher": "Leeds United",
+      "reason": "missing_or_stale_publication_time",
+      "source_id": "lee-news",
+      "title": "No fresh concerns says Farke as squad prepares for Manchester City without suspended man - Leeds United",
+      "url": "https://www.leedsunited.com/en/news/no-fresh-concerns-says-farke-as-squad-prepares-for-manchester-city-without-suspended-man"
+    }
+  ],
   "deadline": "2026-12-01T18:30:00Z",
   "gw": 13,
   "policy": "explicit absences auto-apply; nuanced claims are review candidates",
