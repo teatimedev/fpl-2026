@@ -1,9 +1,9 @@
 {
   "affected_clubs": [],
   "affected_owned": [],
-  "checked_at": "2026-12-01T21:36:25Z",
+  "checked_at": "2026-12-02T17:37:40Z",
   "claims": 1,
-  "coverage": 0.5,
+  "coverage": 0.45,
   "deadline": "2026-12-05T11:00:00Z",
   "gw": 14,
   "notification_key": "651ef657bf43434171f3",
@@ -926,7 +926,7 @@
     },
     "264": {
       "chance": 0,
-      "news": "Groin injury - Unknown return date",
+      "news": "Groin injury - Expected back 16 Jan",
       "status": "i"
     },
     "265": {
@@ -3386,10 +3386,21 @@
     }
   },
   "official_fpl_ok": true,
-  "price_changed": [],
+  "price_changed": [
+    90,
+    204,
+    263,
+    321,
+    428,
+    480,
+    493,
+    578,
+    593,
+    605
+  ],
   "rebuild_required": true,
   "state_changed": false,
-  "status": "amber",
+  "status": "red",
   "urgent": false,
   "version": 1
 }
