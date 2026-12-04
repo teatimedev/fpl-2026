@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04T10:26:38Z",
- "latest_gw": 12,
+ "generated": "2026-12-04T19:23:35Z",
+ "latest_gw": 13,
  "gws": [
   {
    "gw": 1,
@@ -168,111 +168,125 @@
     "minutes_gain": 25
    },
    "generated": "2026-12-04T10:26:38Z"
+  },
+  {
+   "gw": 13,
+   "n": 364,
+   "counts": {
+    "on_model": 188,
+    "role_change": 7,
+    "variance": 40,
+    "minutes_loss": 29,
+    "unavailable": 30,
+    "minutes_watch": 42,
+    "minutes_gain": 28
+   },
+   "generated": "2026-12-04T19:23:35Z"
   }
  ],
- "classes_graded_gws": 11,
+ "classes_graded_gws": 12,
  "by_class": {
   "on_model": {
-   "n": 2036,
-   "gws": 11,
-   "next_start_rate": 0.56,
-   "next_residual_mean": 0.05
+   "n": 2206,
+   "gws": 12,
+   "next_start_rate": 0.565,
+   "next_residual_mean": 0.07
   },
   "variance/finishing": {
-   "n": 207,
-   "gws": 11,
-   "next_start_rate": 0.87,
-   "next_residual_mean": 0.01
+   "n": 226,
+   "gws": 12,
+   "next_start_rate": 0.858,
+   "next_residual_mean": -0.03
   },
   "variance": {
-   "n": 631,
-   "gws": 11,
-   "next_start_rate": 0.916,
-   "next_residual_mean": 0.2
+   "n": 682,
+   "gws": 12,
+   "next_start_rate": 0.906,
+   "next_residual_mean": 0.13
   },
   "minutes_loss/cameo": {
-   "n": 188,
-   "gws": 11,
-   "next_start_rate": 0.399,
-   "next_residual_mean": -0.27
+   "n": 209,
+   "gws": 12,
+   "next_start_rate": 0.416,
+   "next_residual_mean": -0.24
   },
   "minutes_loss": {
-   "n": 324,
-   "gws": 11,
-   "next_start_rate": 0.361,
+   "n": 352,
+   "gws": 12,
+   "next_start_rate": 0.372,
    "next_residual_mean": -0.4
   },
   "unavailable": {
-   "n": 487,
-   "gws": 11,
-   "next_start_rate": 0.271,
+   "n": 523,
+   "gws": 12,
+   "next_start_rate": 0.275,
    "next_residual_mean": -0.58
   },
   "minutes_loss/dnp": {
-   "n": 136,
-   "gws": 11,
-   "next_start_rate": 0.309,
-   "next_residual_mean": -0.58
+   "n": 143,
+   "gws": 12,
+   "next_start_rate": 0.308,
+   "next_residual_mean": -0.64
   },
   "variance/team": {
-   "n": 397,
-   "gws": 11,
-   "next_start_rate": 0.937,
-   "next_residual_mean": 0.31
+   "n": 426,
+   "gws": 12,
+   "next_start_rate": 0.93,
+   "next_residual_mean": 0.24
   },
   "variance/defcon": {
-   "n": 12,
-   "gws": 9,
+   "n": 14,
+   "gws": 10,
    "next_start_rate": 1.0,
-   "next_residual_mean": 0.87
+   "next_residual_mean": 0.51
   },
   "minutes_watch/fringe": {
-   "n": 297,
-   "gws": 11,
-   "next_start_rate": 0.229,
-   "next_residual_mean": -0.04
+   "n": 330,
+   "gws": 12,
+   "next_start_rate": 0.245,
+   "next_residual_mean": 0.01
   },
   "minutes_watch": {
-   "n": 423,
-   "gws": 11,
-   "next_start_rate": 0.314,
-   "next_residual_mean": -0.18
+   "n": 470,
+   "gws": 12,
+   "next_start_rate": 0.328,
+   "next_residual_mean": -0.15
   },
   "minutes_watch/hooked": {
-   "n": 126,
-   "gws": 11,
-   "next_start_rate": 0.516,
-   "next_residual_mean": -0.48
+   "n": 140,
+   "gws": 12,
+   "next_start_rate": 0.521,
+   "next_residual_mean": -0.52
   },
   "minutes_gain": {
-   "n": 208,
-   "gws": 11,
-   "next_start_rate": 0.707,
-   "next_residual_mean": 0.7
+   "n": 233,
+   "gws": 12,
+   "next_start_rate": 0.682,
+   "next_residual_mean": 0.71
   },
   "variance/bonus": {
-   "n": 15,
-   "gws": 6,
-   "next_start_rate": 0.933,
-   "next_residual_mean": -0.71
+   "n": 16,
+   "gws": 7,
+   "next_start_rate": 0.875,
+   "next_residual_mean": -0.9
   },
   "role_change/setpiece": {
-   "n": 32,
-   "gws": 8,
-   "next_start_rate": 0.781,
-   "next_residual_mean": 0.08
+   "n": 33,
+   "gws": 9,
+   "next_start_rate": 0.788,
+   "next_residual_mean": 0.37
   },
   "role_change": {
-   "n": 96,
-   "gws": 10,
-   "next_start_rate": 0.885,
-   "next_residual_mean": -0.4
+   "n": 105,
+   "gws": 11,
+   "next_start_rate": 0.876,
+   "next_residual_mean": -0.34
   },
   "role_change/xgi": {
-   "n": 64,
-   "gws": 9,
-   "next_start_rate": 0.937,
-   "next_residual_mean": -0.64
+   "n": 72,
+   "gws": 10,
+   "next_start_rate": 0.917,
+   "next_residual_mean": -0.67
   }
  },
  "note": "Classes never change a projection or a transfer number; they change what the digest shows first and how it words it."

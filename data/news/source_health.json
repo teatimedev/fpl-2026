@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-04T10:22:01Z",
-  "coverage": 0.4,
+  "checked_at": "2026-12-04T19:18:19Z",
+  "coverage": 0.45,
   "enabled": 20,
   "gw": 14,
-  "healthy": 8,
+  "healthy": 9,
   "official_fpl_ok": true,
   "sources": [
     {
@@ -16,28 +16,31 @@
       "club": "ARS",
       "content_hash": "4df04abcf46aedd6c25a93bc465510586096eb9ef8785389d7f9b216d3c2d9ad",
       "documents": 2,
-      "error": "HTTP Error 503: Service Unavailable",
       "etag": "\"2xxwl14mhr1rtn\"",
       "id": "ars-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Arsenal",
-      "status": "error",
+      "status": "ok",
       "url": "https://www.arsenal.com/news"
     },
     {
       "article_errors": 0,
       "article_validators": {
         "https://www.avfc.co.uk/news/2026/december/04/prematch-crystal-palace-fpl-preview/": {
-          "etag": "W/\"VXjvCxaIqr\"",
-          "last_modified": "Fri, 04 Dec 2026 10:21:51 GMT"
+          "etag": "W/\"RBB1GeoSiW\"",
+          "last_modified": "Fri, 04 Dec 2026 19:08:52 GMT"
+        },
+        "https://www.avfc.co.uk/news/2026/december/04/prematch-team-news-for-palace-clash/": {
+          "etag": "W/\"0TYn6uffX8\"",
+          "last_modified": "Fri, 04 Dec 2026 19:18:08 GMT"
         }
       },
       "club": "AVL",
-      "content_hash": "8ee1fc03e97591711fff140c6a26330b9085b5b168a61dc94e96d8138d75e4ee",
-      "documents": 2,
-      "etag": "W/\"2nQqG84McG\"",
+      "content_hash": "ba3914628be3f9771fdf1c40ed62c6672afb8026280f85a2afc53eef6a18114a",
+      "documents": 3,
+      "etag": "W/\"Hig7pUwH1J\"",
       "id": "avl-news",
-      "last_modified": "Fri, 04 Dec 2026 10:20:10 GMT",
+      "last_modified": "Fri, 04 Dec 2026 19:05:54 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Aston Villa",
       "status": "ok",
@@ -76,17 +79,17 @@
     {
       "article_errors": 0,
       "article_validators": {
+        "https://www.brentfordfc.com/en/news/first-team-brentford-v-manchester-city-premier-league-06-12-2026-team-news-igor-thiago-callum-wilson": {},
         "https://www.brentfordfc.com/en/news/first-team-callum-wilson-injury-update-brentford-v-arsenal-premier-league-02-12-2026": {},
         "https://www.brentfordfc.com/en/news/first-team-confirmed-brentford-v-arsenal-premier-league-team-news-02-12-2026": {},
         "https://www.brentfordfc.com/en/news/first-team-confirmed-manchester-united-v-brentford-premier-league-team-news-28-11-2026": {},
-        "https://www.brentfordfc.com/en/news/first-team-keith-andrews-callum-wislon-yehor-yarmoliuk-injury-update": {},
-        "https://www.brentfordfc.com/en/news/first-team-manchester-united-v-brentford-premier-league-28-11-2026-injury-update": {}
+        "https://www.brentfordfc.com/en/news/first-team-keith-andrews-callum-wislon-yehor-yarmoliuk-injury-update": {}
       },
       "club": "BRE",
-      "content_hash": "b5ee308c3d71d7f3506cfaf68eb2b69313f7e472a9c473162daad1d3dab57a22",
-      "documents": 5,
+      "content_hash": "3b6c4094fce53cce8cfca3da4ba63a384e44838547c203282f8095395f1381f4",
+      "documents": 6,
       "id": "bre-news",
-      "last_modified": "Fri, 04 Dec 2026 08:03:40 GMT",
+      "last_modified": "Fri, 04 Dec 2026 18:20:17 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Brentford",
       "status": "ok",
@@ -124,13 +127,12 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.cpfc.co.uk/news/first-team/team-news-frank-makes-four-changes-as-palace-face-chelsea/": {},
         "https://www.cpfc.co.uk/news/first-team/team-news-frank-updates-ahead-of-villa-park-trip/": {}
       },
       "club": "CRY",
-      "content_hash": "f17dc6d9e9f24422a676b0be6fbf2065aa5caac65fad880a4369f6f58cde8a8d",
+      "content_hash": "788f675d1d4097975dee938dcbb9691c8fd08c0cf74daf15738873cd6497f395",
       "documents": 2,
-      "etag": "\"p8s9a2e1jm8x5y\"",
+      "etag": "\"2nfu1qhz438zgg\"",
       "id": "cry-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Crystal Palace",
@@ -142,10 +144,10 @@
       "article_validators": {},
       "club": "EVE",
       "content_hash": "54e2021d53c5959c4e3dc30111359c37658673c2e65215e1aaabf24197933129",
-      "documents": 0,
-      "etag": "\"2953658b298b43b082773215c494d3fb\"",
+      "documents": 1,
+      "etag": "\"0c4ccc41bf591151894e6cb296baa6c9\"",
       "id": "eve-news",
-      "last_modified": "Fri, 04 Dec 2026 02:05:19 GMT",
+      "last_modified": "Fri, 04 Dec 2026 16:07:01 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Everton",
       "status": "no_articles",
@@ -181,30 +183,33 @@
     },
     {
       "article_errors": 0,
-      "article_validators": {},
+      "article_validators": {
+        "https://www.itfc.co.uk/news/2026/december/04/matchday-guide---leeds-united--a-/": {
+          "etag": "\"ccc0cc6f6cc3e4ee3269b120134627be\"",
+          "last_modified": "Fri, 04 Dec 2026 09:01:30 GMT"
+        }
+      },
       "club": "IPS",
-      "content_hash": "557d8b28daa43369b361d44e9a4357fecd44871efbb82ff463fe2998fae82295",
-      "documents": 1,
-      "etag": "\"bc7acee820787e91f2acd8731b75bc02\"",
+      "content_hash": "3885168eb13fd60232f3ad1c9bf75bd4cf75448effc72b2e7a3efe74463dc737",
+      "documents": 2,
+      "etag": "\"e8f6479e6f8ef18ddc802f902eaf10c8\"",
       "id": "ips-news",
-      "last_modified": "Fri, 04 Dec 2026 09:01:30 GMT",
+      "last_modified": "Fri, 04 Dec 2026 16:22:41 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Ipswich Town",
-      "status": "no_articles",
+      "status": "ok",
       "url": "https://www.itfc.co.uk/news/"
     },
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.leedsunited.com/en/news/fa-youth-cup-team-news-mills-and-njinko-start-against-lincoln-city": {},
-        "https://www.leedsunited.com/en/news/i-feel-for-him-farke-reveals-fresh-injury-blow-and-leeds-face-gudmundsson-wait": {},
-        "https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-ipswich-press-conference": {}
+        "https://www.leedsunited.com/en/news/leeds-united-vs-ipswich-town-team-news-key-stats-and-everything-you-need-to-know": {}
       },
       "club": "LEE",
-      "content_hash": "9dc368160b75b3c8b2f33f6d9f21061bfd54a7071cfc0e09c3546eade0781603",
-      "documents": 4,
+      "content_hash": "ebdce55f5d1faa901bf4cb0eb66c1bd15a3caf9a63efac1a33b2fafa44fe3f74",
+      "documents": 2,
       "id": "lee-news",
-      "last_modified": "Fri, 04 Dec 2026 10:08:04 GMT",
+      "last_modified": "Fri, 04 Dec 2026 19:01:12 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Leeds United",
       "status": "ok",
@@ -213,15 +218,14 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.liverpoolfc.com/news/injury-update-milos-kerkez-available-for-chelsea-clash": {},
-        "https://www.liverpoolfc.com/news/listing/mens-team-news": {},
-        "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-chelsea-press-conference": {}
+        "https://www.liverpoolfc.com/news/chelsea-v-liverpool-team-news-3": {},
+        "https://www.liverpoolfc.com/news/listing/mens-team-news": {}
       },
       "club": "LIV",
-      "content_hash": "2a060685282c4f5be926a8b00754db4df0b0b3ec6aa8ec449f4d065a6673f975",
-      "documents": 4,
+      "content_hash": "cfda52041ce1d169b87f27ae5a54b0dcd396a7f4f81e78784bad04219cf7a90a",
+      "documents": 3,
       "id": "liv-news",
-      "last_modified": "Fri, 04 Dec 2026 10:07:25 GMT",
+      "last_modified": "Fri, 04 Dec 2026 17:26:02 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Liverpool",
       "status": "ok",
@@ -230,14 +234,15 @@
     {
       "article_errors": 0,
       "article_validators": {
-        "https://www.mancity.com/citytv/mens/enzo-maresca-202627-brentford-manchester-city-press-conference-63931971": {},
-        "https://www.mancity.com/news/mens/brentford-v-city-match-preview-pl-5-dec-63931812": {},
-        "https://www.mancity.com/news/mens/brentford-v-manchester-city-enzo-maresca-team-news-update-63931973": {}
+        "https://www.mancity.com/news/mens/brentford-v-city-match-preview-pl-5-dec-63931812": {
+          "last_modified": "Fri, 04 Dec 2026 18:56:43 GMT"
+        }
       },
       "club": "MCI",
-      "content_hash": "c31f5ea9d67f99ab31b5cfa02d01020390cedf718c4fb2c4464c0dc01f6bef3b",
-      "documents": 4,
+      "content_hash": "c436e3eabf72039c86badb44c7183b20778036b48d36ff14f7d7dd8de74b63d6",
+      "documents": 2,
       "id": "mci-news",
+      "last_modified": "Fri, 04 Dec 2026 18:52:32 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Manchester City",
       "status": "ok",
@@ -266,16 +271,14 @@
     },
     {
       "article_errors": 0,
-      "article_validators": {
-        "https://www.newcastleunited.com/en/news/man-united-h-team-news-26-27": {}
-      },
+      "article_validators": {},
       "club": "NEW",
-      "content_hash": "8ccd1efc3990349231f6a1898e7f02737cf84e4802284ba40b69dc16d38b4c24",
-      "documents": 2,
+      "content_hash": "0a6b8c823be59841f202d15368b90849071587caea5aa59521491b0d9d2af312",
+      "documents": 1,
       "id": "new-news",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Newcastle United",
-      "status": "ok",
+      "status": "no_articles",
       "url": "https://www.newcastleunited.com/en/news"
     },
     {
@@ -284,9 +287,9 @@
       "club": "NFO",
       "content_hash": "7e8d3ccef16c588705fe6cd8ac05f4850fda11480d3be8f3046c35028994a835",
       "documents": 1,
-      "etag": "\"8a59c9b6bbf1bd0cc11d583b108cd521\"",
+      "etag": "\"ef61912657da15cbc4a4f24bb22cd244\"",
       "id": "nfo-news",
-      "last_modified": "Fri, 04 Dec 2026 10:17:05 GMT",
+      "last_modified": "Fri, 04 Dec 2026 18:48:11 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Nottingham Forest",
       "status": "no_articles",
@@ -298,9 +301,9 @@
       "club": "SUN",
       "content_hash": "83ec15aaae3409e9a938b70f4d73928762d5e0ab7390b0daee6538811cc6d630",
       "documents": 1,
-      "etag": "\"c2430c896696b8dd3aed650a3c1813ff\"",
+      "etag": "\"d0832cd9b0e3fce09dd1d2de9ae5d01f\"",
       "id": "sun-news",
-      "last_modified": "Fri, 04 Dec 2026 10:06:44 GMT",
+      "last_modified": "Fri, 04 Dec 2026 12:19:43 GMT",
       "parser_version": "public-article-v2+explicit-fixture-subject-v3",
       "publisher": "Sunderland",
       "status": "no_articles",
