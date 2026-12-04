@@ -2096,7 +2096,6 @@
     },
     {
       "aliases": [
-        "Pickford",
         "Jordan Pickford"
       ],
       "canonical": "Jordan Pickford",
@@ -6214,6 +6213,24 @@
       "canonical": "Tom Proctor",
       "club": "SUN",
       "player_id": 675
+    },
+    {
+      "aliases": [
+        "G. Pickford",
+        "George Pickford"
+      ],
+      "canonical": "George Pickford",
+      "club": "EVE",
+      "player_id": 676
+    },
+    {
+      "aliases": [
+        "Jones",
+        "Jenson Jones"
+      ],
+      "canonical": "Jenson Jones",
+      "club": "SUN",
+      "player_id": 677
     }
   ],
   "version": 1

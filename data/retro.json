@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:41:43Z",
+ "generated": "2026-12-04T08:08:10Z",
  "latest_gw": 12,
  "gws": [
   {
@@ -159,15 +159,15 @@
    "gw": 12,
    "n": 366,
    "counts": {
-    "on_model": 171,
+    "on_model": 170,
     "role_change": 9,
-    "variance": 57,
-    "minutes_loss": 27,
-    "minutes_watch": 46,
-    "unavailable": 30,
-    "minutes_gain": 26
+    "variance": 51,
+    "minutes_loss": 28,
+    "minutes_watch": 47,
+    "unavailable": 36,
+    "minutes_gain": 25
    },
-   "generated": "2026-12-02T17:41:43Z"
+   "generated": "2026-12-04T08:08:10Z"
   }
  ],
  "classes_graded_gws": 11,
