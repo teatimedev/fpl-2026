@@ -1,6 +1,6 @@
 # FPL weekly — Gameweek 14
 
-Deadline **Sat 05 Dec, 11:00 UTC** — 1d 2h away.
+Deadline **Sat 05 Dec, 11:00 UTC** — 1d 0h away.
 Projections cover GW14–19.
 
 ## Captain: **Haaland** (MCI)
@@ -35,8 +35,7 @@ The pair adds 6.8 expected captain points including vice fallback; non-appearanc
 
 ## Your lineup vs the model  (FPL entry 3415101, picks from GW13)
 
-- **Bench → start:** Emersonn (2.9) is on your bench; the model starts him over Tarkowski (0.0), +2.9.
-- **Bench order:** your first sub is O'Shea (2.8); Sadiki (2.8) is the better first man off.
+- **Bench → start:** Calafiori (3.6) is on your bench; the model starts him over O'Shea (2.8), +0.8.
 
 ## Check before the deadline
 
@@ -71,11 +70,11 @@ Gain is the lift to your expected starting XI and captain plus modelled auto-sub
 
 | out | in | £ | XI + captain | auto-sub | total | net |
 |---|---|---|---|---|---|---|
-| Tarkowski + Sadiki | De Cuyper + Gomez | -0.2 | +12.7 | +1.9 | +14.6 | **+14.6** |
-| Mbeumo + Sadiki | Ødegaard + Ndiaye | -0.2 | +17.3 | -3.4 | +13.9 | **+13.9** |
-| Mbeumo + Sadiki | Barnes + O.Dango | -0.1 | +17.4 | -3.5 | +13.9 | **+13.9** |
-| Mbeumo + Sadiki | O.Dango + Barnes | -0.1 | +17.4 | -3.5 | +13.9 | **+13.9** |
-| Mbeumo + Sadiki | Ndiaye + Ødegaard | -0.2 | +17.3 | -3.4 | +13.9 | **+13.9** |
+| Sadiki + Tarkowski | Gomez + De Cuyper | -0.2 | +12.7 | +1.9 | +14.6 | **+14.6** |
+| Sadiki + Mbeumo | Ødegaard + Ndiaye | -0.2 | +17.3 | -3.4 | +13.9 | **+13.9** |
+| Sadiki + Mbeumo | Barnes + O.Dango | -0.1 | +17.4 | -3.5 | +13.9 | **+13.9** |
+| Sadiki + Mbeumo | O.Dango + Barnes | -0.1 | +17.4 | -3.5 | +13.9 | **+13.9** |
+| Sadiki + Mbeumo | Ndiaye + Ødegaard | -0.2 | +17.3 | -3.4 | +13.9 | **+13.9** |
 
 
 ## The next six weeks, planned
@@ -87,7 +86,7 @@ Selected path under the current policy: **408.2** pts (0 hits). Making no move t
 | action tested now | window gain vs hold | policy buffer | clears buffer |
 |---|---|---|---|
 | Calafiori, Tarkowski, Emersonn, Gvardiol, Mbeumo → Silva, Van den Berg, De Cuyper, Gomez, Isak | +4.26 | 0.0 | yes |
-| Sadiki, Mbeumo → O.Dango, Barnes | +2.15 | 0.0 | yes |
+| Sadiki, Mbeumo → O.Dango, Barnes | +2.29 | 0.0 | yes |
 | Tarkowski → De Cuyper | +2.06 | 0.0 | yes |
 | Mbeumo → Wirtz | +0.48 | 0.0 | yes |
 | Tavernier → Ødegaard | +0.45 | 0.0 | yes |
@@ -124,19 +123,19 @@ Net transfer flow this gameweek; ownership pressure is shown only where its deno
 
 | rising | pressure | net | falling | pressure | net |
 |---|---|---|---|---|---|
-| Barnes £6.2 | +33.4% | +523,940 | Rogers £8.1 | -6.6% | -367,197 |
-| Wirtz £7.8 | +11.4% | +369,757 | Palmer £9.6 ⭑ | -10.5% | -248,596 |
-| Hill £5.8 | +17.1% | +151,442 | Cherki £7.6 | -7.0% | -192,146 |
-| Calvert-Lewin £6.1 | +4.4% | +104,178 | Calafiori £5.7 ⭑ | -3.4% | -167,607 |
-| Evanilson £6.7 | +2.8% | +101,221 | Konsa £4.8 | -5.8% | -153,220 |
-| Tavernier £6.9 ⭑ | +2.3% | +96,430 | Tarkowski £6.1 ⭑ | -5.6% | -78,829 |
+| Barnes £6.2 | +34.6% | +559,337 | Rogers £8.1 | -7.1% | -392,124 |
+| Wirtz £7.8 | +11.9% | +388,957 | Palmer £9.6 ⭑ | -11.1% | -263,187 |
+| Hill £5.8 | +18.1% | +162,603 | Cherki £7.6 | -7.4% | -202,701 |
+| Calvert-Lewin £6.1 | +4.8% | +114,063 | Calafiori £5.7 ⭑ | -3.6% | -177,325 |
+| Evanilson £6.7 | +3.0% | +107,362 | Konsa £4.8 | -6.1% | -161,408 |
+| Tavernier £6.9 ⭑ | +2.4% | +103,460 | Tarkowski £6.1 ⭑ | -6.0% | -82,628 |
 
 ⭑ = in your squad.
 
 ---
 
-_Generated 2026-12-04 08:16 UTC. Forecasts and simulation probabilities are estimates. The historical rate benchmark does not validate the complete live decision system; use the archived deadline scorecard to track its forward results._
+_Generated 2026-12-04 10:35 UTC. Forecasts and simulation probabilities are estimates. The historical rate benchmark does not validate the complete live decision system; use the archived deadline scorecard to track its forward results._
 
 ## Scouting
 
-20 sourced observations; 8 API calls. Review these alongside the transfer stress tests in the app.
+19 sourced observations; 8 API calls. Review these alongside the transfer stress tests in the app.
