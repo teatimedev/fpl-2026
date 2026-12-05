@@ -171,7 +171,7 @@
    "weeks": [
     [
      14,
-     7.5
+     8.0
     ],
     [
      15,
@@ -179,35 +179,35 @@
     ],
     [
      16,
-     7.9
+     8.3
     ],
     [
      17,
-     7.3
+     6.0
     ],
     [
      18,
-     4.1
+     4.0
     ],
     [
      19,
-     12.4
+     11.7
     ]
    ],
    "best_gw": 19,
-   "best": 12.4,
-   "now": 7.5,
+   "best": 11.7,
+   "now": 8.0,
    "play": false,
-   "advice": "Hold. Widest gap left is GW19 (12.4 behind the optimised one-week squad); this week 7.5.",
+   "advice": "Hold. Widest gap left is GW19 (11.7 behind the optimised one-week squad); this week 8.0.",
    "last_eligible": 19
   },
   "wildcard": {
    "name": "Wildcard",
-   "now": 9.5,
+   "now": 8.3,
    "gap_trend": [
     [
      14,
-     7.5
+     8.0
     ],
     [
      15,
@@ -215,33 +215,33 @@
     ],
     [
      16,
-     7.9
+     8.3
     ],
     [
      17,
-     7.3
+     6.0
     ],
     [
      18,
-     4.1
+     4.0
     ],
     [
      19,
-     12.4
+     11.7
     ]
    ],
    "play": false,
-   "advice": "Hold. Unlimited transfers now are worth 9.5 over the window. The squad is decaying: gap to the optimised one-week squad 7.5 \u2192 12.4 by GW19.",
+   "advice": "Hold. Unlimited transfers now are worth 8.3 over the window. The squad is decaying: gap to the optimised one-week squad 8.0 \u2192 11.7 by GW19.",
    "last_eligible": 19
   }
  },
  "gaps": {
-  "14": 7.5,
+  "14": 8.0,
   "15": 7.1,
-  "16": 7.9,
-  "17": 7.3,
-  "18": 4.1,
-  "19": 12.4
+  "16": 8.3,
+  "17": 6.0,
+  "18": 4.0,
+  "19": 11.7
  },
  "method": "Incremental points relative to ordinary XI, captain fallback and autosubs. Free Hit uses a linear candidate search followed by full lineup scoring. Timing assumes the current squad and forecasts persist; future transfers and joint chip scheduling are not modelled."
 }

@@ -1,6 +1,6 @@
 # FPL weekly — Gameweek 14
 
-Deadline **Sat 05 Dec, 11:00 UTC** — 0d 15h away.
+Deadline **Sat 05 Dec, 11:00 UTC** — 0d 8h away.
 Projections cover GW14–19.
 
 ## GW13 in review — what happened, and what it does and does not change
@@ -95,30 +95,29 @@ Gain is the lift to your expected starting XI and captain plus modelled auto-sub
 
 **Minutes warning:** Tavernier did not start last week while healthy (28', deadline start estimate 95%) — check first. Best legal same-position replacement: Ødegaard (+4.6: +6.6 XI/captain, -2.0 auto-sub cover).
 
-**Minutes warning:** Mbeumo did not start last week while healthy (45', deadline start estimate 79%) — sell-grade. Best legal same-position replacement: Wirtz (+7.0: +10.9 XI/captain, -3.8 auto-sub cover).
+**Minutes warning:** Mbeumo did not start last week while healthy (45', deadline start estimate 79%) — sell-grade. Best legal same-position replacement: Ødegaard (+6.0: +9.6 XI/captain, -3.6 auto-sub cover).
 
 **Minutes warning:** Calafiori did not start last week while healthy (0', deadline start estimate 90%) — check first. Best legal same-position replacement: De Cuyper (+2.4: +4.7 XI/captain, -2.3 auto-sub cover).
 
 | out | in | £ | XI + captain | auto-sub | total | net |
 |---|---|---|---|---|---|---|
 | Tarkowski (EVE) | De Cuyper (BHA) | -0.5 | +5.9 | +1.2 | **+7.1** | +7.1 |
-| Mbeumo (MUN) | Wirtz (LIV) | +0.1 | +10.9 | -3.8 | **+7.0** | +7.0 |
-| Tavernier (BOU) | Ødegaard (ARS) | -0.3 | +6.6 | -2.0 | **+4.6** | +4.6 |
+| Mbeumo (MUN) | Ødegaard (ARS) | -1.1 | +9.6 | -3.6 | **+6.0** | +6.0 |
+| Tavernier (BOU) | Ødegaard (ARS) | -0.4 | +6.6 | -2.0 | **+4.6** | +4.6 |
 | Gvardiol (MCI) | De Cuyper (BHA) | +0.1 | +5.8 | -2.2 | **+3.6** | +3.6 |
+| Emersonn (IPS) | Kostoulas (BHA) | +0.1 | +0.8 | +2.2 | **+3.0** | +3.0 |
 | Sadiki (SUN) | Tanaka (LEE) | +0.1 | +1.9 | +0.8 | **+2.7** | +2.7 |
 | Calafiori (ARS) | De Cuyper (BHA) | -0.1 | +4.7 | -2.3 | **+2.4** | +2.4 |
 | Thiaw (NEW) | Van den Berg (BRE) | +0.0 | +3.2 | -1.2 | **+2.0** | +2.0 |
-| Emersonn (IPS) | Emegha (CHE) | -0.5 | -3.1 | +4.8 | **+1.7** | +1.7 |
 
 _Last week, for the names above:_
 - Mbeumo — minutes loss (cameo): 45 minutes, healthy (status a; deadline start estimate 79%) — second consecutive non-start: sell-grade.
-- Wirtz — role change (xgi): last 3 starts: 2.40 xGI vs 1.30 expected, above the 80% band (+-0.89) — reassess
-- Tavernier — minutes loss (cameo): 28 minutes, healthy (status a; deadline start estimate 95%) First non-start of a regular: check Friday's presser; two in a row is sell-grade.
 - Ødegaard — variance (finishing): 90', 0.16 xG, 0 goals, 2 pts (proj 4.7). Finishing (-2.0).
+- Tavernier — minutes loss (cameo): 28 minutes, healthy (status a; deadline start estimate 95%) First non-start of a regular: check Friday's presser; two in a row is sell-grade.
+- Emersonn — variance (finishing): 70', 0.47 xG, 0 goals, 2 pts (proj 3.2). Finishing (-2.1).
+- Kostoulas — variance (finishing): 62', 0.45 xG, 0 goals, 2 pts (proj 2.7). Finishing (-1.9).
 - Tanaka — minutes watch (hooked): started, hooked on 45'
 - Calafiori — minutes loss (dnp): 0 minutes, healthy (status a; deadline start estimate 90%) First non-start of a regular: check Friday's presser; two in a row is sell-grade.
-- Emersonn — variance (finishing): 70', 0.47 xG, 0 goals, 2 pts (proj 3.2). Finishing (-2.1).
-- Emegha — minutes gain: started at a 25% deadline estimate, 90'
 
 **Recommended:** Calafiori→Silva, Tarkowski→Van den Berg, Gvardiol→De Cuyper, Mbeumo→Gomez, Emersonn→Isak this week (+4.7 versus holding/re-planning).
 
@@ -130,8 +129,8 @@ _Minutes check:_ the verdict above is on the numbers; Tavernier, Mbeumo, Calafio
 |---|---|---|---|---|---|---|
 | Sadiki + Tarkowski | Gomez + De Cuyper | -0.2 | +12.5 | +2.0 | +14.5 | **+14.5** |
 | Sadiki + Mbeumo | Ødegaard + Ndiaye | -0.2 | +17.3 | -3.4 | +13.8 | **+13.8** |
-| Sadiki + Mbeumo | Barnes + O.Dango | -0.1 | +17.3 | -3.5 | +13.8 | **+13.8** |
-| Sadiki + Mbeumo | O.Dango + Barnes | -0.1 | +17.3 | -3.5 | +13.8 | **+13.8** |
+| Sadiki + Mbeumo | Barnes + O.Dango | +0.0 | +17.3 | -3.5 | +13.8 | **+13.8** |
+| Sadiki + Mbeumo | O.Dango + Barnes | +0.0 | +17.3 | -3.5 | +13.8 | **+13.8** |
 | Sadiki + Mbeumo | Ndiaye + Ødegaard | -0.2 | +17.3 | -3.4 | +13.8 | **+13.8** |
 
 
@@ -146,7 +145,7 @@ Selected path under the current policy: **408.8** pts (0 hits). Making no move t
 | Calafiori, Tarkowski, Emersonn, Gvardiol, Mbeumo → Silva, Van den Berg, De Cuyper, Gomez, Isak | +4.69 | 0.0 | yes |
 | Sadiki, Mbeumo → Ødegaard, Ndiaye | +0.61 | 0.0 | yes |
 | Tarkowski → De Cuyper | +1.97 | 0.0 | yes |
-| Mbeumo → Wirtz | +0.57 | 0.0 | yes |
+| Mbeumo → Ødegaard | -0.02 | 0.0 | no |
 | Tavernier → Ødegaard | -0.02 | 0.0 | no |
 | Sadiki, Tarkowski → De Cuyper, Gomez | +3.89 | 0.0 | yes |
 | Calafiori, Tarkowski, Emersonn, Gvardiol, Mbeumo → Silva, Van den Berg, De Cuyper, Gomez, Isak | +4.69 | 0.0 | yes |
@@ -168,8 +167,8 @@ No double or blank gameweeks in the fixture list yet — they appear when cup ti
 |---|---|---|---|
 | Bench Boost | 5.9 | GW17: 8.4 | Hold. Best-looking week for this one is GW17 (8.4 extra points); this week is 5.9. Second copy (GW20–38): best week GW32 (9.6). |
 | Triple Captain | — | GW32: 8.9 (Haaland) | Hold. Best week for this one is GW32: Haaland (8.9 extra). |
-| Free Hit | 7.5 | GW19: 12.4 | Hold. Widest gap left is GW19 (12.4 behind the optimised one-week squad); this week 7.5. |
-| Wildcard | +9.5 over the window | — | Hold. Unlimited transfers now are worth 9.5 over the window. The squad is decaying: gap to the optimised one-week squad 7.5 → 12.4 by GW19. |
+| Free Hit | 8.0 | GW19: 11.7 | Hold. Widest gap left is GW19 (11.7 behind the optimised one-week squad); this week 8.0. |
+| Wildcard | +8.3 over the window | — | Hold. Unlimited transfers now are worth 8.3 over the window. The squad is decaying: gap to the optimised one-week squad 8.0 → 11.7 by GW19. |
 
 _Thresholds are heuristics: bench ≥ 12, captain extra ≥ 8, free-hit gap ≥ 12, wildcard ≥ 20 over the window, and "as good as any week left" means within 10%. The season outlook holds minutes constant, so weeks far out are fixture strength, not form._
 Incremental points relative to ordinary XI, captain fallback and autosubs. Free Hit uses a linear candidate search followed by full lineup scoring. Timing assumes the current squad and forecasts persist; future transfers and joint chip scheduling are not modelled.
@@ -180,19 +179,15 @@ Net transfer flow this gameweek; ownership pressure is shown only where its deno
 
 | rising | pressure | net | falling | pressure | net |
 |---|---|---|---|---|---|
-| Barnes £6.2 | +42.0% | +787,713 | Rogers £8.1 | -10.3% | -551,201 |
-| Wirtz £7.8 | +15.1% | +514,147 | Palmer £9.6 ⭑ | -15.8% | -356,546 |
-| Hill £5.8 | +23.6% | +235,888 | Cherki £7.6 | -10.2% | -271,702 |
-| Calvert-Lewin £6.1 | +7.5% | +186,246 | Calafiori £5.7 ⭑ | -4.8% | -237,224 |
-| Tavernier £6.9 ⭑ | +3.5% | +150,955 | Konsa £4.8 | -8.3% | -212,550 |
-| Evanilson £6.7 | +4.1% | +147,265 | Tarkowski £6.1 ⭑ | -8.1% | -110,344 |
+| Barnes £6.3 | +45.6% | +933,477 | Rogers £8.1 | -12.5% | -656,422 |
+| Wirtz £7.9 | +17.0% | +592,499 | Palmer £9.6 ⭑ | -19.5% | -424,303 |
+| Hill £5.8 | +26.4% | +285,214 | Cherki £7.6 | -11.9% | -313,296 |
+| Calvert-Lewin £6.2 | +9.3% | +237,465 | Calafiori £5.7 ⭑ | -5.7% | -276,028 |
+| Tavernier £7.0 ⭑ | +4.3% | +186,094 | Konsa £4.8 | -9.8% | -246,977 |
+| Evanilson £6.8 | +4.7% | +171,650 | Tarkowski £6.1 ⭑ | -9.4% | -126,336 |
 
 ⭑ = in your squad.
 
 ---
 
-_Generated 2026-12-04 19:34 UTC. Forecasts and simulation probabilities are estimates. The historical rate benchmark does not validate the complete live decision system; use the archived deadline scorecard to track its forward results._
-
-## Scouting
-
-9 sourced observations; 2 API calls. Review these alongside the transfer stress tests in the app.
+_Generated 2026-12-05 02:08 UTC. Forecasts and simulation probabilities are estimates. The historical rate benchmark does not validate the complete live decision system; use the archived deadline scorecard to track its forward results._
